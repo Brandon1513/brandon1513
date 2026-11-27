@@ -53,8 +53,8 @@ Me gusta construir herramientas internas que resuelven problemas reales del nego
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
 | [Sitema de Gestión de Proveedores](https://github.com/Brandon1513/sistema-gestion-proveedores) | Gestión de proveedores | React · Node.js |
-| [Dasavena Compras]([https://github.com/Brandon1513/REPO](https://github.com/Brandon1513/dascompras) | Sistema de compras interno | TypeScript · MongoDB |
-| [Lero Lero]([https://github.com/Brandon1513/REPO](https://github.com/Brandon1513/lerolero) | Sistema de rutas para negocio | React Native |
+| [Dasavena Compras](https://github.com/Brandon1513/dascompras) | Sistema de compras interno | TypeScript · MongoDB |
+| [Lero Lero](https://github.com/Brandon1513/lerolero) | Sistema de rutas para negocio | React Native |
  
 ---
  
